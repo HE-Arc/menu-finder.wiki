@@ -1,5 +1,3 @@
-
-# Homestead
 Afin d'avoir un environnement de développement uniforme, nous avons décidé d'utiliser [Homestead](https://laravel.com/docs/5.7/homestead) qui est la box [Vagrant](https://www.vagrantup.com/intro/index.html) officiel de Laravel.
 
 ## Mise en place d'Homestead
