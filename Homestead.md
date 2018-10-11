@@ -45,6 +45,9 @@ Toutes les commandes suivantes doivent être exécutées depuis le répertoire d
 
 Pour exécuter des commandes Vagrant sur la box Homestead sans se soucier du répertoire de travail, [voir ici](https://laravel.com/docs/5.7/homestead#daily-usage).
 
+### Installation de PostGIS pendant le provisioning de la box
+Ajouter le contenu de [ce gist](https://gist.github.com/JoeCrescoll/d6e0628baa24c6fb8ffd258df90f0a6e) au fichier ```~/Homestead/after.sh``` (modifiez si nécessaire les variables ```db_name```, ```db_user``` et ```db_pass``` du script) et *reprovisionnez* la box. Voir [#7](../issues/#7).
+
 ## Sources
 * [Documentation Homestead](https://laravel.com/docs/5.7/homestead)
 * [Laravel Homestead with Windows 10 Step by Step setup procedure with explanation](https://medium.com/@eaimanshoshi/i-am-going-to-write-down-step-by-step-procedure-to-setup-homestead-for-laravel-5-2-17491a423aa) par [Eaiman Shoshi](https://medium.com/@eaimanshoshi)
