@@ -21,10 +21,12 @@ Testé sur Windows et Linux, avec la version 7.18.0 d'Homestead et en utilisant 
 **Attention, au format des chemins du host sur Windows (```c:/path/to/project```, et PAS ```C:\path\to\project```)**. [Exemple avec format chemin host sur Windows](https://gist.github.com/JoeCrescoll/cdde0cea827c6f5c566230a7b62dbb92).
 7. Modifiez votre fichier ```/etc/hosts```(ou ```C:\Windows\System32\drivers\etc\hosts``` sur Windows) et ajoutez-y les associations ```{IP de la box Homestead}  {nom de domaine}```. Par exemple:
    ```
-   192.168.10.10                menu-finder.localhost
-   192.168.10.10                foobar.localhost
+   192.168.10.10                menu-finder.test
+   192.168.10.10                foobar.test
    ```
    L'adresse IP de la box Homestead peut se trouver dans le fichier ```Homestead.yaml```.
+
+**Note:** Si vous utilisez un TLD ``.localhost``, [Chrome refusera](https://github.com/laravel/homestead/issues/695) de se connecter à la box Vagrant à moins de spécifier le port 8000 dans l'adresse (par exemple ``http://menu-finder.localhost`` retournera une erreur ``ERR_CONNECTION_REFUSED``, mais ``http://menu-finder.localhost:8000`` fonctionnera).
 
 ## Commandes Vagrant
 Toutes les commandes suivantes doivent être exécutées depuis le répertoire d'Homestead (```~/Homestead```).
