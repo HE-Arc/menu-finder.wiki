@@ -52,7 +52,7 @@ poweruser@menufinder $ git clone git@github.com:HE-Arc/menu-finder.git
 
 ## Installation PostGIS
 PostGIS est une extension pour le serveur Postgres, or celui-ci tourne dans un autre container.<br>
-Un nouveau serveur Postgres doit donc être installé directement sur le container Laravel (à moins de demander de compiler PostGIS dans les instructions du Dockerfile comme [ici](https://github.com/appropriate/docker-postgis/blob    /f6d28e4a1871b1f72e1c893ff103f10b6d7cb6e1/10-2.4/alpine/Dockerfile)).
+Un nouveau serveur Postgres doit donc être installé directement sur le container Laravel (à moins de demander de compiler PostGIS dans les instructions du Dockerfile comme [ici](https://github.com/appropriate/docker-postgis/blob/f6d28e4a1871b1f72e1c893ff103f10b6d7cb6e1/10-2.4/alpine/Dockerfile).
 
 ### Mise à jour OS du container
 Bizarrement, le container semble tourner sur [Ubuntu 17.04 (Zesty)](https://doc.ubuntu-fr.org/zesty) qui est en *end of life* depuis janvier 2018 et donc les dépôts du container sont *down*. Par conséquent, il faut passer sur 18.04 (Bionic, qui est une version LTS en plus).
