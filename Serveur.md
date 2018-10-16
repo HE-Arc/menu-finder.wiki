@@ -36,6 +36,7 @@ Il peut être nécessaire d'ajuster quelques "trucs" lors du premier push sur le
 
 - DocumentRoot Nginx : ``/home/poweruser/www/app/public``
 - Voir [variables d'environnement](#variables-denvironnement) pour la configuration du ``.env``
+- Adresse du proxy à ajouter au champ ``X_FORWARDED_TRUSTED_PROXIES`` : ``172.18.0.6`` (cf. [issue #14](https://github.com/HE-Arc/menu-finder/issues/14))
 
 ### Solution de secours
 Il est aussi possible de cloner le projet directement depuis le serveur, mais il faut dans ce cas ajouter une clé de déploiement sur le dépôt GitHub
