@@ -28,7 +28,7 @@ user@host $ git remote add production ssh://poweruser@srvz-webapp.he-arc.ch:2256
 Ça y est ! :muscle: <br>
 Maintenant, pour déployer, il suffit de pusher sur le dépôt de déploiement :
 ```
-user@host $ git push -u production master
+user@host $ git push production master
 ```
 
 ### Premier push
